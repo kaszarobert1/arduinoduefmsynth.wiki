@@ -44,7 +44,7 @@ contains prestige.
  
 
 <h2>Videos</h2>
-<iframe width="650" height="350" src="https://www.youtube.com/embed/S69mrqfcqR8" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<a href="https://www.youtube.com/embed/S69mrqfcqR8">Youtube Video1</a>
 <h2>Pictures</h2>
 <p class="center">
 <a href="pictures/arduinodue.png"><img src=pictures/arduinodue.png width="155" height="250"></a>
