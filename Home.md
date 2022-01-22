@@ -15,7 +15,7 @@
     </head>
     <body>
  <h1>Polyphonic Fm synthesizer with Arduino Due</h1>
-<img src=pictures/ArduinoDue.jpg width="650">
+<img src=https://regi.kkszki.hu/kaszarobert/pictures/ArduinoDue.jpg width="650">
 <h2>Project description</h2>
 <p>Arduino Due has two 12-bit DACs (with digital-to-analog converters). We take advantage of this,
 to get audio output. Running program
@@ -54,19 +54,19 @@ contains prestige.
 </p>
 <h2>Downloadable audio:</h2>
 <p class="center">
-<a href="forras/hang1.mp3">Hang1</a>
-<a href="forras/hang2.mp3">Hang2</a>
-<a href="forras/hang3.mp3">Hang3</a>
-<a href="forras/hang4.mp3">Hang4</a>
-<a href="forras/hang5.mp3">Hang5</a>
-<a href="forras/hang6.mp3">Hang6</a>
-<a href="forras/hang7.mp3">Hang7</a>
-<a href="forras/hang8.mp3">Hang8</a>
-<a href="forras/hang9.mp3">Hang9</a>
-<a href="forras/hang10.mp3">Hang10</a>
-<a href="forras/hang11.mp3">Hang11</a>
-<a href="forras/hang12.mp3">Hang12</a>
-<a href="forras/hang13.mp3">Hang13</a>
+<a href="https://regi.kkszki.hu/kaszarobert/forras/hang1.mp3">Hang1</a>
+<a href="https://regi.kkszki.hu/kaszarobert/forras/hang2.mp3">Hang2</a>
+<a href="https://regi.kkszki.hu/kaszarobert/forras/hang3.mp3">Hang3</a>
+<a href="https://regi.kkszki.hu/kaszarobert/forras/hang4.mp3">Hang4</a>
+<a href="https://regi.kkszki.hu/kaszarobert/forras/hang5.mp3">Hang5</a>
+<a href="https://regi.kkszki.hu/kaszarobert/forras/hang6.mp3">Hang6</a>
+<a href="https://regi.kkszki.hu/kaszarobert/forras/hang7.mp3">Hang7</a>
+<a href="https://regi.kkszki.hu/kaszarobert/forras/hang8.mp3">Hang8</a>
+<a href="https://regi.kkszki.hu/kaszarobert/forras/hang9.mp3">Hang9</a>
+<a href="https://regi.kkszki.hu/kaszarobert/forras/hang10.mp3">Hang10</a>
+<a href="https://regi.kkszki.hu/kaszarobert/forras/hang11.mp3">Hang11</a>
+<a href="https://regi.kkszki.hu/kaszarobert/forras/hang12.mp3">Hang12</a>
+<a href="https://regi.kkszki.hu/kaszarobert/forras/hang13.mp3">Hang13</a>
 </p>
 
 <h2>About the program:</h2>
