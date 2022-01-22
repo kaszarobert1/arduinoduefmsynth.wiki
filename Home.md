@@ -1,19 +1,3 @@
-<!DOCTYPE html>
-<html lang="hu">
-    <head>
-        <title>
-            kaszarobert
-        </title>
-        <link rel="stylesheet" href="style/style.css" />
-		 <link rel="stylesheet" href="style/animation2.css" />    
-        <script type="text/javascript">
-            Javascript, ha kell.
-        </script>
-        <meta charset="utf-8" />
-                
-		﻿<h2>Publikációk</h2>	
-    </head>
-    <body>
  <h1>Polyphonic Fm synthesizer with Arduino Due</h1>
 <img src=https://regi.kkszki.hu/kaszarobert/pictures/ArduinoDue.jpg width="650">
 <h2>Project description</h2>
@@ -80,7 +64,7 @@ In this way, the desired frequency can be produced with high accuracy:
 </p>
 <p>It was found in the documentation for a Yamaha YM2151 chip in the implementation of fm modulation
  was a formula to help me:</p>
-<img src=pictures/fmmodulacio.png width="650">
+<img src=https://regi.kkszki.hu/kaszarobert/pictures/fmmodulacio.png width="650">
 <p>You can see here that the modulation, if the value of B Level is zero, then returns only a simple sine signal.
 If the volume of the modulator is not zero, then its volume-dependent value is added to or subtracted from the frequency of the carrier, thus modulating its frequency.
 Of course, in the meantime, the current frequencies of the oscillators must always be monitored, as they can change depending on the pich curve!
