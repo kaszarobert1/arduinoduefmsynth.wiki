@@ -10,27 +10,12 @@
             Javascript, ha kell.
         </script>
         <meta charset="utf-8" />
-    </head>
-    <body>
-        <header id="fejlec">
-    
-
-            <h1>Kasza Róbert informatika oldala</h1> 
-        </header>
-        <section id="tartalom">
-           
-            <div id="lenyeg">
                 
 		﻿<h2>Publikációk</h2>	
-
-<h2>ARDUINO</h2>
-<h3><a href="/kaszarobert/index.php?m=3&n=1&lang=1#kezd">Fm szintetizátor Arduino Due-val.(magyar nyelv)</a></h3>
-<h3><a href="/kaszarobert/index.php?m=3&n=2&lang=2#kezd">Fm synthesizer with Arduino Due. (in English)</a></h3>
-
+    </head>
+    <body>
  <h1>Polyphonic Fm synthesizer with Arduino Due</h1>
-
 <img src=pictures/ArduinoDue.jpg width="650">
-
 <h2>Project description</h2>
 <p>Arduino Due has two 12-bit DACs (with digital-to-analog converters). We take advantage of this,
 to get audio output. Running program
@@ -336,24 +321,7 @@ I started from the following program:<Br />
  I cut the buffer values. And to everyone who left to work. Good luck testing!</p>
  <p class="center">Contact:</p>
  <p class="center"><a href="">kaszarobert@gmail.com</a></p>	
- 
-  	                     
-
-	
-<p class="centerkicsi"><Br />Az utolsó módosítás: 2020 December 21 20:35:39.</p>
-            </div>
-        </section>
-        <footer>
-          
-<nav class="footer">
-                <a class="footer" href="index.php?m=1"><b>Kezdőlap</b></a>
-                <a class="footer" href="index.php?m=2"><b>Tananyag</b></a>
-                <a class="footer" href="index.php?m=3"><b>Publikációk</b></a>
-                <a class="footer" href="index.php?m=4"><b>Galéria</b></a>
-                <a class="footer" href="index.php?m=5"><b>Kapcsolat</b></a>
-</nav>
-                      
-        </footer>
+   	                     
     </body>
 </html>
 
