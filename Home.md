@@ -47,10 +47,10 @@ contains prestige.
 <a href="https://www.youtube.com/embed/S69mrqfcqR8">Youtube Video1</a>
 <h2>Pictures</h2>
 <p class="center">
-<a href="https://regi.kkszki.hu/kaszarobert/pictures/arduinodue.png"><img src=pictures/arduinodue.png width="155" height="250"></a>
-<a href="https://regi.kkszki.hu/kaszarobert/pictures/programkod1.png"><img src=pictures/programkod1.png width="155" height="250"></a>
-<a href="https://regi.kkszki.hu/kaszarobert/pictures/keszulek.jpg"><img src=pictures/keszulek.jpg width="155" height="250"></a>
-<a href="https://regi.kkszki.hu/kaszarobert/pictures/opto.png"><img src=pictures/opto.png width="155" height="250"></a>
+<a href="https://regi.kkszki.hu/kaszarobert/pictures/arduinodue.png"><img src=https://regi.kkszki.hu/kaszarobert/pictures/arduinodue.png width="155" height="250"></a>
+<a href="https://regi.kkszki.hu/kaszarobert/pictures/programkod1.png"><img src=https://regi.kkszki.hu/kaszarobert/pictures/programkod1.png width="155" height="250"></a>
+<a href="https://regi.kkszki.hu/kaszarobert/pictures/keszulek.jpg"><img src=https://regi.kkszki.hu/kaszarobert/pictures/keszulek.jpg width="155" height="250"></a>
+<a href="https://regi.kkszki.hu/kaszarobert/pictures/opto.png"><img src=https://regi.kkszki.hu/kaszarobert/pictures/opto.png width="155" height="250"></a>
 </p>
 <h2>Downloadable audio:</h2>
 <p class="center">
