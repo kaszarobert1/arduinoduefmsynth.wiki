@@ -47,10 +47,10 @@ contains prestige.
 <a href="https://www.youtube.com/embed/S69mrqfcqR8">Youtube Video1</a>
 <h2>Pictures</h2>
 <p class="center">
-<a href="pictures/arduinodue.png"><img src=pictures/arduinodue.png width="155" height="250"></a>
-<a href="pictures/programkod1.png"><img src=pictures/programkod1.png width="155" height="250"></a>
-<a href="pictures/keszulek.jpg"><img src=pictures/keszulek.jpg width="155" height="250"></a>
-<a href="pictures/opto.png"><img src=pictures/opto.png width="155" height="250"></a>
+<a href="https://regi.kkszki.hu/kaszarobert/pictures/arduinodue.png"><img src=pictures/arduinodue.png width="155" height="250"></a>
+<a href="https://regi.kkszki.hu/kaszarobert/pictures/programkod1.png"><img src=pictures/programkod1.png width="155" height="250"></a>
+<a href="https://regi.kkszki.hu/kaszarobert/pictures/keszulek.jpg"><img src=pictures/keszulek.jpg width="155" height="250"></a>
+<a href="https://regi.kkszki.hu/kaszarobert/pictures/opto.png"><img src=pictures/opto.png width="155" height="250"></a>
 </p>
 <h2>Downloadable audio:</h2>
 <p class="center">
@@ -105,13 +105,13 @@ If you have any ideas for optimizing modulation functions, feel free to write!
 The implementation of a PWM synthesis-based algorithm, which has arisen in further developments, still exists only in principle.
 </p>
 <p>The structure of the program is illustrated in the following figure:</p>
-<a href="pictures/blokkdiagram.png"><img src=pictures/blokkdiagram.png width="650"></a>
+<a href="https://regi.kkszki.hu/kaszarobert/pictures/blokkdiagram.png"><img src=https://regi.kkszki.hu/kaszarobert/pictures/blokkdiagram.png width="650"></a>
 <p>The audio signal is generated in the buffer of the Audio.h library. It still needs to be resolved at the moment due to volume increases
 extreme curve transition. These harmonics are unfortunately heard at the output. This problem is shown in the figure below.
 Otherwise, it can be reduced by averaging or adjusting the parameter of the TV curve accordingly.
 <p>
 <p class="center">
-<img src=pictures/gorbejavitani.png width="650">
+<img src=https://regi.kkszki.hu/kaszarobert/pictures/gorbejavitani.png width="650">
 </p>
 <p>The compiled buffer is written to the DAC with the following functions.</p>
 <p class=kod>   Audio.prepare(buffer, audiobuffersize, volume);<Br />		
@@ -151,7 +151,7 @@ if (gorbetime[0] == maxtime0) {<Br />
       }<Br />
  </p>
  <p class="center">
-<img src=pictures/tvagorbe.png width="650">
+<img src=https://regi.kkszki.hu/kaszarobert/pictures/tvagorbe.png width="650">
 </p>
 <p class=kod>
    if (op1ar > 1) {<Br />
@@ -312,7 +312,7 @@ I started from the following program:<Br />
  it is expected that the control of the parameters and the display will be solved with an Arduino Nano at a later date.
  </p>
  
-<p class="center"><img src=pictures/pcszoftver.png width="650"></p>
+<p class="center"><img src=https://regi.kkszki.hu/kaszarobert/pictures/pcszoftver.png width="650"></p>
 <p class="center">The alpha version of the PC software can be downloaded:</p>
  <p class="center"><a href="forras/midi.rar">LINK </a></p>
  <h2>Thank:</h2>
